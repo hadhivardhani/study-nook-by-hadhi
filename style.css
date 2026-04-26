@@ -1,0 +1,41 @@
+body {
+    background-color: #fff0f5;
+    font-family: 'Segoe UI', sans-serif;
+    color: #444;
+}
+
+.navbar {
+    background-color: #f8c8dc;
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.btn-pink {
+    background-color: #f8a5c2;
+    color: white;
+    border-radius: 20px;
+}
+
+.btn-pink:hover {
+    background-color: #f78fb3;
+}
+
+textarea {
+    border-radius: 15px;
+    border: 1px solid #f8c8dc;
+}
+
+input {
+    border-radius: 15px;
+}
+
+.center-box {
+    max-width: 400px;
+    margin: auto;
+    margin-top: 100px;
+}
